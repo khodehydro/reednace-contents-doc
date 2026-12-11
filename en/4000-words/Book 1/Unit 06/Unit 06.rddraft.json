@@ -1,0 +1,5767 @@
+{
+  "draftSchemaVersion": 1,
+  "songId": "en-4000-book1-u06",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "title": "4000 Essential English Words — Book 1 — Unit 6: The Twins",
+  "artist": "4000 Essential English Words — Book 1",
+  "level": "A1",
+  "createdAt": "2026-12-11T00:00:00Z",
+  "generator": "Reedance content agent — 4000 Essential English Words Book 1",
+  "notes": "Unit 06 of Book 1: 20 headwords, bilingual target-word study lines, vocabulary cards, grammar guidance, supplementary idiom, 15 review questions, and an original three-page classroom-review story. Headword sequence follows the Book 1 source data.",
+  "sources": {
+    "lyrics": {
+      "description": "Book 1, Unit 06: newly structured bilingual study lines for the source unit headwords.",
+      "rightsStatus": "documented"
+    },
+    "lesson": {
+      "description": "Headword list and unit ordering adapted from the supplied 4000 Essential English Words Book 1 data; bilingual glosses, study prompts, explanations, review questions, grammar notes, and story prepared for Reedance.",
+      "rightsStatus": "documented"
+    }
+  },
+  "credits": {
+    "lyrics": "4000 Essential English Words — Book 1, Unit 06 (headword sequence)",
+    "noticeFa": "ترتیب و فهرست سرواژه‌ها بر اساس دادهٔ کتاب 4000 واژهٔ ضروری انگلیسی، جلد اول است؛ توضیحات دوزبانه، جمله‌های آموزشی، نکات دستوری، تمرین‌ها و داستان بازبینی و برای ریدنس تنظیم شده‌اند.",
+    "noticeEn": "Headword sequence follows the supplied 4000 Essential English Words Book 1 data. Bilingual study prompts, learning notes, review questions, and the story are prepared for Reedance."
+  },
+  "lyrics": [
+    {
+      "id": "line-1",
+      "text": "The word “apart” means when people or things are apart, they are not next to each other.",
+      "translationFa": "واژهٔ «apart» به معنی «جدا، دور از هم» است.",
+      "translationEn": "The word “apart” means when people or things are apart, they are not next to each other.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "apart",
+          "translationFa": "واژهٔ «apart» به معنی «جدا، دور از هم» است.",
+          "translationEn": "meaning of apart",
+          "lexemeId": "en:apart"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "when",
+          "translationFa": "when",
+          "translationEn": "when"
+        },
+        {
+          "surface": "people",
+          "translationFa": "people",
+          "translationEn": "people"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "things",
+          "translationFa": "things",
+          "translationEn": "things"
+        },
+        {
+          "surface": "are",
+          "translationFa": "are",
+          "translationEn": "are"
+        },
+        {
+          "surface": "apart",
+          "translationFa": "واژهٔ «apart» به معنی «جدا، دور از هم» است.",
+          "translationEn": "meaning of apart",
+          "lexemeId": "en:apart"
+        },
+        {
+          "surface": ",",
+          "translationFa": ",",
+          "translationEn": ","
+        },
+        {
+          "surface": "they",
+          "translationFa": "they",
+          "translationEn": "they"
+        },
+        {
+          "surface": "are",
+          "translationFa": "are",
+          "translationEn": "are"
+        },
+        {
+          "surface": "not",
+          "translationFa": "not",
+          "translationEn": "not"
+        },
+        {
+          "surface": "next",
+          "translationFa": "next",
+          "translationEn": "next"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "each",
+          "translationFa": "each",
+          "translationEn": "each"
+        },
+        {
+          "surface": "other",
+          "translationFa": "other",
+          "translationEn": "other"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "text": "The word “attribute” means a characteristic of a person or thing.",
+      "translationFa": "واژهٔ «attribute» به معنی «ویژگی؛ نسبت دادن» است.",
+      "translationEn": "The word “attribute” means a characteristic of a person or thing.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "attribute",
+          "translationFa": "واژهٔ «attribute» به معنی «ویژگی؛ نسبت دادن» است.",
+          "translationEn": "meaning of attribute",
+          "lexemeId": "en:attribute"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "characteristic",
+          "translationFa": "characteristic",
+          "translationEn": "characteristic"
+        },
+        {
+          "surface": "of",
+          "translationFa": "of",
+          "translationEn": "of"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "person",
+          "translationFa": "person",
+          "translationEn": "person"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "thing",
+          "translationFa": "thing",
+          "translationEn": "thing"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "text": "The word “bilingual” means a bilingual person can speak two languages.",
+      "translationFa": "واژهٔ «bilingual» به معنی «دوزبانه» است.",
+      "translationEn": "The word “bilingual” means a bilingual person can speak two languages.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "bilingual",
+          "translationFa": "واژهٔ «bilingual» به معنی «دوزبانه» است.",
+          "translationEn": "meaning of bilingual",
+          "lexemeId": "en:bilingual"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "bilingual",
+          "translationFa": "واژهٔ «bilingual» به معنی «دوزبانه» است.",
+          "translationEn": "meaning of bilingual",
+          "lexemeId": "en:bilingual"
+        },
+        {
+          "surface": "person",
+          "translationFa": "person",
+          "translationEn": "person"
+        },
+        {
+          "surface": "can",
+          "translationFa": "can",
+          "translationEn": "can"
+        },
+        {
+          "surface": "speak",
+          "translationFa": "speak",
+          "translationEn": "speak"
+        },
+        {
+          "surface": "two",
+          "translationFa": "two",
+          "translationEn": "two"
+        },
+        {
+          "surface": "languages",
+          "translationFa": "languages",
+          "translationEn": "languages"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "text": "The word “completely” means totally; in every detail.",
+      "translationFa": "واژهٔ «completely» به معنی «کاملاً، به‌طور کامل» است.",
+      "translationEn": "The word “completely” means totally; in every detail.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "completely",
+          "translationFa": "واژهٔ «completely» به معنی «کاملاً، به‌طور کامل» است.",
+          "translationEn": "meaning of completely",
+          "lexemeId": "en:completely"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "totally",
+          "translationFa": "totally",
+          "translationEn": "totally"
+        },
+        {
+          "surface": ";",
+          "translationFa": ";",
+          "translationEn": ";"
+        },
+        {
+          "surface": "in",
+          "translationFa": "in",
+          "translationEn": "in"
+        },
+        {
+          "surface": "every",
+          "translationFa": "every",
+          "translationEn": "every"
+        },
+        {
+          "surface": "detail",
+          "translationFa": "detail",
+          "translationEn": "detail"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "text": "The word “dash” means to dash means to run or move quickly.",
+      "translationFa": "واژهٔ «dash» به معنی «با شتاب دویدن؛ خط تیره» است.",
+      "translationEn": "The word “dash” means to dash means to run or move quickly.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "dash",
+          "translationFa": "واژهٔ «dash» به معنی «با شتاب دویدن؛ خط تیره» است.",
+          "translationEn": "meaning of dash",
+          "lexemeId": "en:dash"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "dash",
+          "translationFa": "واژهٔ «dash» به معنی «با شتاب دویدن؛ خط تیره» است.",
+          "translationEn": "meaning of dash",
+          "lexemeId": "en:dash"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "run",
+          "translationFa": "run",
+          "translationEn": "run"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "move",
+          "translationFa": "move",
+          "translationEn": "move"
+        },
+        {
+          "surface": "quickly",
+          "translationFa": "quickly",
+          "translationEn": "quickly"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "text": "The word “disgust” means a feeling of distaste and anger caused by something rude or unpleasant.",
+      "translationFa": "واژهٔ «disgust» به معنی «انزجار؛ منزجر کردن» است.",
+      "translationEn": "The word “disgust” means a feeling of distaste and anger caused by something rude or unpleasant.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "disgust",
+          "translationFa": "واژهٔ «disgust» به معنی «انزجار؛ منزجر کردن» است.",
+          "translationEn": "meaning of disgust",
+          "lexemeId": "en:disgust"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "feeling",
+          "translationFa": "feeling",
+          "translationEn": "feeling"
+        },
+        {
+          "surface": "of",
+          "translationFa": "of",
+          "translationEn": "of"
+        },
+        {
+          "surface": "distaste",
+          "translationFa": "distaste",
+          "translationEn": "distaste"
+        },
+        {
+          "surface": "and",
+          "translationFa": "and",
+          "translationEn": "and"
+        },
+        {
+          "surface": "anger",
+          "translationFa": "anger",
+          "translationEn": "anger"
+        },
+        {
+          "surface": "caused",
+          "translationFa": "caused",
+          "translationEn": "caused"
+        },
+        {
+          "surface": "by",
+          "translationFa": "by",
+          "translationEn": "by"
+        },
+        {
+          "surface": "something",
+          "translationFa": "something",
+          "translationEn": "something"
+        },
+        {
+          "surface": "rude",
+          "translationFa": "rude",
+          "translationEn": "rude"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "unpleasant",
+          "translationFa": "unpleasant",
+          "translationEn": "unpleasant"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "text": "The word “fashionable” means something fashionable is what people like to wear and do now.",
+      "translationFa": "واژهٔ «fashionable» به معنی «مد روز، شیک» است.",
+      "translationEn": "The word “fashionable” means something fashionable is what people like to wear and do now.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "fashionable",
+          "translationFa": "واژهٔ «fashionable» به معنی «مد روز، شیک» است.",
+          "translationEn": "meaning of fashionable",
+          "lexemeId": "en:fashionable"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "something",
+          "translationFa": "something",
+          "translationEn": "something"
+        },
+        {
+          "surface": "fashionable",
+          "translationFa": "واژهٔ «fashionable» به معنی «مد روز، شیک» است.",
+          "translationEn": "meaning of fashionable",
+          "lexemeId": "en:fashionable"
+        },
+        {
+          "surface": "is",
+          "translationFa": "is",
+          "translationEn": "is"
+        },
+        {
+          "surface": "what",
+          "translationFa": "what",
+          "translationEn": "what"
+        },
+        {
+          "surface": "people",
+          "translationFa": "people",
+          "translationEn": "people"
+        },
+        {
+          "surface": "like",
+          "translationFa": "like",
+          "translationEn": "like"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "wear",
+          "translationFa": "wear",
+          "translationEn": "wear"
+        },
+        {
+          "surface": "and",
+          "translationFa": "and",
+          "translationEn": "and"
+        },
+        {
+          "surface": "do",
+          "translationFa": "do",
+          "translationEn": "do"
+        },
+        {
+          "surface": "now",
+          "translationFa": "now",
+          "translationEn": "now"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "text": "The word “foreign” means coming from or belonging to another country or language.",
+      "translationFa": "واژهٔ «foreign» به معنی «خارجی، بیگانه» است.",
+      "translationEn": "The word “foreign” means coming from or belonging to another country or language.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "foreign",
+          "translationFa": "واژهٔ «foreign» به معنی «خارجی، بیگانه» است.",
+          "translationEn": "meaning of foreign",
+          "lexemeId": "en:foreign"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "coming",
+          "translationFa": "coming",
+          "translationEn": "coming"
+        },
+        {
+          "surface": "from",
+          "translationFa": "from",
+          "translationEn": "from"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "belonging",
+          "translationFa": "belonging",
+          "translationEn": "belonging"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "another",
+          "translationFa": "another",
+          "translationEn": "another"
+        },
+        {
+          "surface": "country",
+          "translationFa": "country",
+          "translationEn": "country"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "language",
+          "translationFa": "language",
+          "translationEn": "language"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "text": "The word “gulf” means a gap between people who do not understand each other.",
+      "translationFa": "واژهٔ «gulf» به معنی «خلیج؛ شکاف بزرگ» است.",
+      "translationEn": "The word “gulf” means a gap between people who do not understand each other.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "gulf",
+          "translationFa": "واژهٔ «gulf» به معنی «خلیج؛ شکاف بزرگ» است.",
+          "translationEn": "meaning of gulf",
+          "lexemeId": "en:gulf"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "gap",
+          "translationFa": "gap",
+          "translationEn": "gap"
+        },
+        {
+          "surface": "between",
+          "translationFa": "between",
+          "translationEn": "between"
+        },
+        {
+          "surface": "people",
+          "translationFa": "people",
+          "translationEn": "people"
+        },
+        {
+          "surface": "who",
+          "translationFa": "who",
+          "translationEn": "who"
+        },
+        {
+          "surface": "do",
+          "translationFa": "do",
+          "translationEn": "do"
+        },
+        {
+          "surface": "not",
+          "translationFa": "not",
+          "translationEn": "not"
+        },
+        {
+          "surface": "understand",
+          "translationFa": "understand",
+          "translationEn": "understand"
+        },
+        {
+          "surface": "each",
+          "translationFa": "each",
+          "translationEn": "each"
+        },
+        {
+          "surface": "other",
+          "translationFa": "other",
+          "translationEn": "other"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "text": "The word “mirror” means to reflect clear shapes, calm sky, or earnest truth faithfully.",
+      "translationFa": "واژهٔ «mirror» به معنی «آینه‌وار بازتاب دادن، منعکس کردن» است.",
+      "translationEn": "The word “mirror” means to reflect clear shapes, calm sky, or earnest truth faithfully.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "mirror",
+          "translationFa": "واژهٔ «mirror» به معنی «آینه‌وار بازتاب دادن، منعکس کردن» است.",
+          "translationEn": "meaning of mirror",
+          "lexemeId": "en:mirror"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "reflect",
+          "translationFa": "reflect",
+          "translationEn": "reflect"
+        },
+        {
+          "surface": "clear",
+          "translationFa": "clear",
+          "translationEn": "clear"
+        },
+        {
+          "surface": "shapes",
+          "translationFa": "shapes",
+          "translationEn": "shapes"
+        },
+        {
+          "surface": ",",
+          "translationFa": ",",
+          "translationEn": ","
+        },
+        {
+          "surface": "calm",
+          "translationFa": "calm",
+          "translationEn": "calm"
+        },
+        {
+          "surface": "sky",
+          "translationFa": "sky",
+          "translationEn": "sky"
+        },
+        {
+          "surface": ",",
+          "translationFa": ",",
+          "translationEn": ","
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "earnest",
+          "translationFa": "earnest",
+          "translationEn": "earnest"
+        },
+        {
+          "surface": "truth",
+          "translationFa": "truth",
+          "translationEn": "truth"
+        },
+        {
+          "surface": "faithfully",
+          "translationFa": "faithfully",
+          "translationEn": "faithfully"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "text": "The word “natural” means coming from nature rather than artificial manufacture.",
+      "translationFa": "واژهٔ «natural» به معنی «طبیعی، ذاتی» است.",
+      "translationEn": "The word “natural” means coming from nature rather than artificial manufacture.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "natural",
+          "translationFa": "واژهٔ «natural» به معنی «طبیعی، ذاتی» است.",
+          "translationEn": "meaning of natural",
+          "lexemeId": "en:natural"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "coming",
+          "translationFa": "coming",
+          "translationEn": "coming"
+        },
+        {
+          "surface": "from",
+          "translationFa": "from",
+          "translationEn": "from"
+        },
+        {
+          "surface": "nature",
+          "translationFa": "nature",
+          "translationEn": "nature"
+        },
+        {
+          "surface": "rather",
+          "translationFa": "rather",
+          "translationEn": "rather"
+        },
+        {
+          "surface": "than",
+          "translationFa": "than",
+          "translationEn": "than"
+        },
+        {
+          "surface": "artificial",
+          "translationFa": "artificial",
+          "translationEn": "artificial"
+        },
+        {
+          "surface": "manufacture",
+          "translationFa": "manufacture",
+          "translationEn": "manufacture"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "text": "The word “nowadays” means nowadays means at the present time.",
+      "translationFa": "واژهٔ «nowadays» به معنی «امروزه، این روزها» است.",
+      "translationEn": "The word “nowadays” means nowadays means at the present time.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "nowadays",
+          "translationFa": "واژهٔ «nowadays» به معنی «امروزه، این روزها» است.",
+          "translationEn": "meaning of nowadays",
+          "lexemeId": "en:nowadays"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "nowadays",
+          "translationFa": "واژهٔ «nowadays» به معنی «امروزه، این روزها» است.",
+          "translationEn": "meaning of nowadays",
+          "lexemeId": "en:nowadays"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "at",
+          "translationFa": "at",
+          "translationEn": "at"
+        },
+        {
+          "surface": "the",
+          "translationFa": "the",
+          "translationEn": "the"
+        },
+        {
+          "surface": "present",
+          "translationFa": "present",
+          "translationEn": "present"
+        },
+        {
+          "surface": "time",
+          "translationFa": "time",
+          "translationEn": "time"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "text": "The word “participant” means someone who joins in a social event or competition.",
+      "translationFa": "واژهٔ «participant» به معنی «شرکت‌کننده» است.",
+      "translationEn": "The word “participant” means someone who joins in a social event or competition.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "participant",
+          "translationFa": "واژهٔ «participant» به معنی «شرکت‌کننده» است.",
+          "translationEn": "meaning of participant",
+          "lexemeId": "en:participant"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "someone",
+          "translationFa": "someone",
+          "translationEn": "someone"
+        },
+        {
+          "surface": "who",
+          "translationFa": "who",
+          "translationEn": "who"
+        },
+        {
+          "surface": "joins",
+          "translationFa": "joins",
+          "translationEn": "joins"
+        },
+        {
+          "surface": "in",
+          "translationFa": "in",
+          "translationEn": "in"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "social",
+          "translationFa": "social",
+          "translationEn": "social"
+        },
+        {
+          "surface": "event",
+          "translationFa": "event",
+          "translationEn": "event"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "competition",
+          "translationFa": "competition",
+          "translationEn": "competition"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "text": "The word “ritual” means a formal custom that people do regularly.",
+      "translationFa": "واژهٔ «ritual» به معنی «آیین، رسم» است.",
+      "translationEn": "The word “ritual” means a formal custom that people do regularly.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "ritual",
+          "translationFa": "واژهٔ «ritual» به معنی «آیین، رسم» است.",
+          "translationEn": "meaning of ritual",
+          "lexemeId": "en:ritual"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "formal",
+          "translationFa": "formal",
+          "translationEn": "formal"
+        },
+        {
+          "surface": "custom",
+          "translationFa": "custom",
+          "translationEn": "custom"
+        },
+        {
+          "surface": "that",
+          "translationFa": "that",
+          "translationEn": "that"
+        },
+        {
+          "surface": "people",
+          "translationFa": "people",
+          "translationEn": "people"
+        },
+        {
+          "surface": "do",
+          "translationFa": "do",
+          "translationEn": "do"
+        },
+        {
+          "surface": "regularly",
+          "translationFa": "regularly",
+          "translationEn": "regularly"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "text": "The word “spoken” means spoken language is what we say.",
+      "translationFa": "واژهٔ «spoken» به معنی «گفتاری، شفاهی» است.",
+      "translationEn": "The word “spoken” means spoken language is what we say.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "spoken",
+          "translationFa": "واژهٔ «spoken» به معنی «گفتاری، شفاهی» است.",
+          "translationEn": "meaning of spoken",
+          "lexemeId": "en:spoken"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "spoken",
+          "translationFa": "واژهٔ «spoken» به معنی «گفتاری، شفاهی» است.",
+          "translationEn": "meaning of spoken",
+          "lexemeId": "en:spoken"
+        },
+        {
+          "surface": "language",
+          "translationFa": "language",
+          "translationEn": "language"
+        },
+        {
+          "surface": "is",
+          "translationFa": "is",
+          "translationEn": "is"
+        },
+        {
+          "surface": "what",
+          "translationFa": "what",
+          "translationEn": "what"
+        },
+        {
+          "surface": "we",
+          "translationFa": "we",
+          "translationEn": "we"
+        },
+        {
+          "surface": "say",
+          "translationFa": "say",
+          "translationEn": "say"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "text": "The word “sport” means active outdoor physical play following fair team rules.",
+      "translationFa": "واژهٔ «sport» به معنی «ورزش، بازی ورزشی» است.",
+      "translationEn": "The word “sport” means active outdoor physical play following fair team rules.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "sport",
+          "translationFa": "واژهٔ «sport» به معنی «ورزش، بازی ورزشی» است.",
+          "translationEn": "meaning of sport",
+          "lexemeId": "en:sport"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "active",
+          "translationFa": "active",
+          "translationEn": "active"
+        },
+        {
+          "surface": "outdoor",
+          "translationFa": "outdoor",
+          "translationEn": "outdoor"
+        },
+        {
+          "surface": "physical",
+          "translationFa": "physical",
+          "translationEn": "physical"
+        },
+        {
+          "surface": "play",
+          "translationFa": "play",
+          "translationEn": "play"
+        },
+        {
+          "surface": "following",
+          "translationFa": "following",
+          "translationEn": "following"
+        },
+        {
+          "surface": "fair",
+          "translationFa": "fair",
+          "translationEn": "fair"
+        },
+        {
+          "surface": "team",
+          "translationFa": "team",
+          "translationEn": "team"
+        },
+        {
+          "surface": "rules",
+          "translationFa": "rules",
+          "translationEn": "rules"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "text": "The word “surprised” means you are surprised when something unexpected happens.",
+      "translationFa": "واژهٔ «surprised» به معنی «متعجب، شگفت‌زده» است.",
+      "translationEn": "The word “surprised” means you are surprised when something unexpected happens.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "surprised",
+          "translationFa": "واژهٔ «surprised» به معنی «متعجب، شگفت‌زده» است.",
+          "translationEn": "meaning of surprised",
+          "lexemeId": "en:surprised"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "you",
+          "translationFa": "you",
+          "translationEn": "you"
+        },
+        {
+          "surface": "are",
+          "translationFa": "are",
+          "translationEn": "are"
+        },
+        {
+          "surface": "surprised",
+          "translationFa": "واژهٔ «surprised» به معنی «متعجب، شگفت‌زده» است.",
+          "translationEn": "meaning of surprised",
+          "lexemeId": "en:surprised"
+        },
+        {
+          "surface": "when",
+          "translationFa": "when",
+          "translationEn": "when"
+        },
+        {
+          "surface": "something",
+          "translationFa": "something",
+          "translationEn": "something"
+        },
+        {
+          "surface": "unexpected",
+          "translationFa": "unexpected",
+          "translationEn": "unexpected"
+        },
+        {
+          "surface": "happens",
+          "translationFa": "happens",
+          "translationEn": "happens"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "text": "The word “tense” means stretched tight or nervous with worry.",
+      "translationFa": "واژهٔ «tense» به معنی «پراضطراب، متشنج، کشیده» است.",
+      "translationEn": "The word “tense” means stretched tight or nervous with worry.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "tense",
+          "translationFa": "واژهٔ «tense» به معنی «پراضطراب، متشنج، کشیده» است.",
+          "translationEn": "meaning of tense",
+          "lexemeId": "en:tense"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "stretched",
+          "translationFa": "stretched",
+          "translationEn": "stretched"
+        },
+        {
+          "surface": "tight",
+          "translationFa": "tight",
+          "translationEn": "tight"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "nervous",
+          "translationFa": "nervous",
+          "translationEn": "nervous"
+        },
+        {
+          "surface": "with",
+          "translationFa": "with",
+          "translationEn": "with"
+        },
+        {
+          "surface": "worry",
+          "translationFa": "worry",
+          "translationEn": "worry"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "text": "The word “totally” means if you totally agree, you agree with everything just said.",
+      "translationFa": "واژهٔ «totally» به معنی «کاملاً، به‌طور کامل» است.",
+      "translationEn": "The word “totally” means if you totally agree, you agree with everything just said.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "totally",
+          "translationFa": "واژهٔ «totally» به معنی «کاملاً، به‌طور کامل» است.",
+          "translationEn": "meaning of totally",
+          "lexemeId": "en:totally"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "if",
+          "translationFa": "if",
+          "translationEn": "if"
+        },
+        {
+          "surface": "you",
+          "translationFa": "you",
+          "translationEn": "you"
+        },
+        {
+          "surface": "totally",
+          "translationFa": "واژهٔ «totally» به معنی «کاملاً، به‌طور کامل» است.",
+          "translationEn": "meaning of totally",
+          "lexemeId": "en:totally"
+        },
+        {
+          "surface": "agree",
+          "translationFa": "agree",
+          "translationEn": "agree"
+        },
+        {
+          "surface": ",",
+          "translationFa": ",",
+          "translationEn": ","
+        },
+        {
+          "surface": "you",
+          "translationFa": "you",
+          "translationEn": "you"
+        },
+        {
+          "surface": "agree",
+          "translationFa": "agree",
+          "translationEn": "agree"
+        },
+        {
+          "surface": "with",
+          "translationFa": "with",
+          "translationEn": "with"
+        },
+        {
+          "surface": "everything",
+          "translationFa": "everything",
+          "translationEn": "everything"
+        },
+        {
+          "surface": "just",
+          "translationFa": "just",
+          "translationEn": "just"
+        },
+        {
+          "surface": "said",
+          "translationFa": "said",
+          "translationEn": "said"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "text": "The word “vague” means not clear or definite.",
+      "translationFa": "واژهٔ «vague» به معنی «مبهم، نامشخص» است.",
+      "translationEn": "The word “vague” means not clear or definite.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "“",
+          "translationFa": "“",
+          "translationEn": "“"
+        },
+        {
+          "surface": "vague",
+          "translationFa": "واژهٔ «vague» به معنی «مبهم، نامشخص» است.",
+          "translationEn": "meaning of vague",
+          "lexemeId": "en:vague"
+        },
+        {
+          "surface": "”",
+          "translationFa": "”",
+          "translationEn": "”"
+        },
+        {
+          "surface": "means",
+          "translationFa": "means",
+          "translationEn": "means"
+        },
+        {
+          "surface": "not",
+          "translationFa": "not",
+          "translationEn": "not"
+        },
+        {
+          "surface": "clear",
+          "translationFa": "clear",
+          "translationEn": "clear"
+        },
+        {
+          "surface": "or",
+          "translationFa": "or",
+          "translationEn": "or"
+        },
+        {
+          "surface": "definite",
+          "translationFa": "definite",
+          "translationEn": "definite"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "text": "The students decided to learn the new word list by heart.",
+      "translationFa": "دانش‌آموزان تصمیم گرفتند فهرست واژه‌های تازه را از بر کنند.",
+      "translationEn": "The students decided to learn the new word list by heart.",
+      "tokens": [
+        {
+          "surface": "The",
+          "translationFa": "The",
+          "translationEn": "The"
+        },
+        {
+          "surface": "students",
+          "translationFa": "students",
+          "translationEn": "students"
+        },
+        {
+          "surface": "decided",
+          "translationFa": "decided",
+          "translationEn": "decided"
+        },
+        {
+          "surface": "to",
+          "translationFa": "to",
+          "translationEn": "to"
+        },
+        {
+          "surface": "learn",
+          "translationFa": "learn",
+          "translationEn": "learn"
+        },
+        {
+          "surface": "the",
+          "translationFa": "the",
+          "translationEn": "the"
+        },
+        {
+          "surface": "new",
+          "translationFa": "new",
+          "translationEn": "new"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "list",
+          "translationFa": "list",
+          "translationEn": "list"
+        },
+        {
+          "surface": "by",
+          "translationFa": "by",
+          "translationEn": "by"
+        },
+        {
+          "surface": "heart",
+          "translationFa": "heart",
+          "translationEn": "heart"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "text": "They reviewed the examples together and corrected one another kindly.",
+      "translationFa": "آن‌ها مثال‌ها را با هم مرور کردند و با مهربانی اشتباه‌های یکدیگر را اصلاح کردند.",
+      "translationEn": "They reviewed the examples together and corrected one another kindly.",
+      "tokens": [
+        {
+          "surface": "They",
+          "translationFa": "They",
+          "translationEn": "They"
+        },
+        {
+          "surface": "reviewed",
+          "translationFa": "reviewed",
+          "translationEn": "reviewed"
+        },
+        {
+          "surface": "the",
+          "translationFa": "the",
+          "translationEn": "the"
+        },
+        {
+          "surface": "examples",
+          "translationFa": "examples",
+          "translationEn": "examples"
+        },
+        {
+          "surface": "together",
+          "translationFa": "together",
+          "translationEn": "together"
+        },
+        {
+          "surface": "and",
+          "translationFa": "and",
+          "translationEn": "and"
+        },
+        {
+          "surface": "corrected",
+          "translationFa": "corrected",
+          "translationEn": "corrected"
+        },
+        {
+          "surface": "one",
+          "translationFa": "one",
+          "translationEn": "one"
+        },
+        {
+          "surface": "another",
+          "translationFa": "another",
+          "translationEn": "another"
+        },
+        {
+          "surface": "kindly",
+          "translationFa": "kindly",
+          "translationEn": "kindly"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "text": "At the end of the lesson, every learner could use a new word in a sentence.",
+      "translationFa": "در پایان درس، هر زبان‌آموز می‌توانست واژه‌ای تازه را در یک جمله به کار ببرد.",
+      "translationEn": "At the end of the lesson, every learner could use a new word in a sentence.",
+      "tokens": [
+        {
+          "surface": "At",
+          "translationFa": "At",
+          "translationEn": "At"
+        },
+        {
+          "surface": "the",
+          "translationFa": "the",
+          "translationEn": "the"
+        },
+        {
+          "surface": "end",
+          "translationFa": "end",
+          "translationEn": "end"
+        },
+        {
+          "surface": "of",
+          "translationFa": "of",
+          "translationEn": "of"
+        },
+        {
+          "surface": "the",
+          "translationFa": "the",
+          "translationEn": "the"
+        },
+        {
+          "surface": "lesson",
+          "translationFa": "lesson",
+          "translationEn": "lesson"
+        },
+        {
+          "surface": ",",
+          "translationFa": ",",
+          "translationEn": ","
+        },
+        {
+          "surface": "every",
+          "translationFa": "every",
+          "translationEn": "every"
+        },
+        {
+          "surface": "learner",
+          "translationFa": "learner",
+          "translationEn": "learner"
+        },
+        {
+          "surface": "could",
+          "translationFa": "could",
+          "translationEn": "could"
+        },
+        {
+          "surface": "use",
+          "translationFa": "use",
+          "translationEn": "use"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "new",
+          "translationFa": "new",
+          "translationEn": "new"
+        },
+        {
+          "surface": "word",
+          "translationFa": "word",
+          "translationEn": "word"
+        },
+        {
+          "surface": "in",
+          "translationFa": "in",
+          "translationEn": "in"
+        },
+        {
+          "surface": "a",
+          "translationFa": "a",
+          "translationEn": "a"
+        },
+        {
+          "surface": "sentence",
+          "translationFa": "sentence",
+          "translationEn": "sentence"
+        },
+        {
+          "surface": ".",
+          "translationFa": ".",
+          "translationEn": "."
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "lexemeId": "en:apart",
+      "lemma": "apart",
+      "normalizedKey": "apart",
+      "translationFa": "جدا، دور از هم",
+      "translationEn": "When people or things are apart, they are not next to each other.",
+      "ipa": "/əˈpɑːrt/",
+      "faReading": "اَپت",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "They moved apart and then came back together.",
+        "translationFa": "نمونه‌ای برای کاربرد «apart» در معنای «جدا، دور از هم».",
+        "translationEn": "They moved apart and then came back together."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:attribute",
+      "lemma": "attribute",
+      "normalizedKey": "attribute",
+      "translationFa": "ویژگی؛ نسبت دادن",
+      "translationEn": "a characteristic of a person or thing.",
+      "ipa": "/ˈætribjù:t/",
+      "faReading": "اَتترایباَتاِ",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "He isn't very clever, but he does have some other positive attributes.",
+        "translationFa": "نمونه‌ای برای کاربرد «attribute» در معنای «ویژگی؛ نسبت دادن».",
+        "translationEn": "He isn't very clever, but he does have some other positive attributes."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:bilingual",
+      "lemma": "bilingual",
+      "normalizedKey": "bilingual",
+      "translationFa": "دوزبانه",
+      "translationEn": "A bilingual person can speak two languages.",
+      "ipa": "/bailíŋgwǝl/",
+      "faReading": "بایلایاَاَل",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Since you already know English, after learning French you'll be bilingual.",
+        "translationFa": "نمونه‌ای برای کاربرد «bilingual» در معنای «دوزبانه».",
+        "translationEn": "Since you already know English, after learning French you'll be bilingual."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:completely",
+      "lemma": "completely",
+      "normalizedKey": "completely",
+      "translationFa": "کاملاً، به‌طور کامل",
+      "translationEn": "totally; in every detail",
+      "ipa": "/kəmˈpliːtli/",
+      "faReading": "کِمپلیتلی",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "After two sunny days, the steep clay path dried completely.",
+        "translationFa": "پس از دو روز آفتابی، مسیر گِلی پرشیب کاملاً خشک شد.",
+        "translationEn": "After two sunny days, the steep clay path dried completely."
+      },
+      "synonyms": [
+        {
+          "text": "totally",
+          "translationFa": "کاملاً، به‌کلی",
+          "translationEn": "entirely without reserve",
+          "faReading": "توتِلی"
+        },
+        {
+          "text": "entirely",
+          "translationFa": "کاملاً، به‌طور کامل",
+          "translationEn": "completely without exception",
+          "faReading": "اینتایِرلی"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "partially",
+          "translationFa": "به‌طور جزئی، تا حدی",
+          "translationEn": "partly rather than completely",
+          "faReading": "پارشِلی"
+        }
+      ]
+    },
+    {
+      "lexemeId": "en:dash",
+      "lemma": "dash",
+      "normalizedKey": "dash",
+      "translationFa": "با شتاب دویدن؛ خط تیره",
+      "translationEn": "To dash means to run or move quickly.",
+      "ipa": "/dæʃ/",
+      "faReading": "داَ",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Helen dashed up the stairs so she wouldn't be late for her appointment.",
+        "translationFa": "نمونه‌ای برای کاربرد «dash» در معنای «با شتاب دویدن؛ خط تیره».",
+        "translationEn": "Helen dashed up the stairs so she wouldn't be late for her appointment."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:disgust",
+      "lemma": "disgust",
+      "normalizedKey": "disgust",
+      "translationFa": "انزجار؛ منزجر کردن",
+      "translationEn": "a feeling of distaste and anger caused by something rude or unpleasant.",
+      "ipa": "/disˈɡʌst/",
+      "faReading": "دایسگاَست",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "He felt disgust toward his date because she had such terrible eating habits.",
+        "translationFa": "نمونه‌ای برای کاربرد «disgust» در معنای «انزجار؛ منزجر کردن».",
+        "translationEn": "He felt disgust toward his date because she had such terrible eating habits."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:fashionable",
+      "lemma": "fashionable",
+      "normalizedKey": "fashionable",
+      "translationFa": "مد روز، شیک",
+      "translationEn": "Something fashionable is what people like to wear and do now.",
+      "ipa": "/ˈfæsənəbl/",
+      "faReading": "فاَایاُناَبلاِ",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "It is very fashionable to wear a hat.",
+        "translationFa": "نمونه‌ای برای کاربرد «fashionable» در معنای «مد روز، شیک».",
+        "translationEn": "It is very fashionable to wear a hat."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:foreign",
+      "lemma": "foreign",
+      "normalizedKey": "foreign",
+      "translationFa": "خارجی، بیگانه",
+      "translationEn": "coming from or belonging to another country or language",
+      "ipa": "/ˈfɒrən/",
+      "faReading": "فورِن",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Short daily dialogues make foreign words stick naturally.",
+        "translationFa": "گفت‌وگوهای کوتاه روزانه باعث می‌شوند واژه‌های خارجی به‌طور طبیعی ماندگار شوند.",
+        "translationEn": "Short daily dialogues make foreign words stick naturally."
+      },
+      "synonyms": [
+        {
+          "text": "overseas",
+          "translationFa": "ماوراءبحار، خارج از کشور",
+          "translationEn": "across the sea; abroad",
+          "faReading": "اووِرسیز"
+        },
+        {
+          "text": "unfamiliar",
+          "translationFa": "ناآشنا",
+          "translationEn": "not accustomed or known",
+          "faReading": "آن‌فِمیلیِر"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "local",
+          "translationFa": "محلی، بومی، منطقه‌ای",
+          "translationEn": "belonging to the nearby town or neighborhood",
+          "faReading": "لوکَل"
+        },
+        {
+          "text": "native",
+          "translationFa": "بومی، محلی، مادری",
+          "translationEn": "born or naturally growing in a region",
+          "faReading": "نِیتیو"
+        }
+      ]
+    },
+    {
+      "lexemeId": "en:gulf",
+      "lemma": "gulf",
+      "normalizedKey": "gulf",
+      "translationFa": "خلیج؛ شکاف بزرگ",
+      "translationEn": "a gap between people who do not understand each other.",
+      "ipa": "/ɡʌlf/",
+      "faReading": "گاَلف",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "There has been a gulf between James and Tony since their parents died.",
+        "translationFa": "نمونه‌ای برای کاربرد «gulf» در معنای «خلیج؛ شکاف بزرگ».",
+        "translationEn": "There has been a gulf between James and Tony since their parents died."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:mirror",
+      "lemma": "mirror",
+      "normalizedKey": "mirror",
+      "translationFa": "آینه‌وار بازتاب دادن، منعکس کردن",
+      "translationEn": "to reflect clear shapes, calm sky, or earnest truth faithfully",
+      "ipa": "/ˈmɪrər/",
+      "faReading": "میرِر",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Still dawn millponds mirror snow peaks cleanly beside quiet cedar docks.",
+        "translationFa": "آبگیرهای ساکت سحرگاهی آسیاب قله‌های برفی را کنار اسکله‌های آرام سدر تمیز بازتاب می‌دهند.",
+        "translationEn": "Still dawn millponds mirror snow peaks cleanly beside quiet cedar docks."
+      },
+      "synonyms": [
+        {
+          "text": "reflect",
+          "translationFa": "منعکس کردن",
+          "translationEn": "show cleanly back"
+        },
+        {
+          "text": "echo",
+          "translationFa": "بازتاباندن",
+          "translationEn": "match steadily"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "distort",
+          "translationFa": "کج نشان دادن",
+          "translationEn": "twist shapes"
+        },
+        {
+          "text": "obscure",
+          "translationFa": "تیره کردن",
+          "translationEn": "hide image"
+        }
+      ]
+    },
+    {
+      "lexemeId": "en:natural",
+      "lemma": "natural",
+      "normalizedKey": "natural",
+      "translationFa": "طبیعی، ذاتی",
+      "translationEn": "coming from nature rather than artificial manufacture",
+      "ipa": "/ˈnætʃərəl/",
+      "faReading": "نَچِرال",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Soft natural wool yarn keeps knit caps breathable and warm.",
+        "translationFa": "نخ پشمی طبیعی کلاه‌های بافتنی را تنفس‌پذیر و گرم نگه می‌دارد.",
+        "translationEn": "Soft natural wool yarn keeps knit caps breathable and warm."
+      },
+      "synonyms": [
+        {
+          "text": "organic",
+          "translationFa": "طبیعی، ارگانیک",
+          "translationEn": "grown naturally without harsh synthetic chemicals",
+          "faReading": "اورگَنیک"
+        },
+        {
+          "text": "native",
+          "translationFa": "بومی، محلی، مادری",
+          "translationEn": "born or naturally growing in a region",
+          "faReading": "نِیتیو"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "artificial",
+          "translationFa": "مصنوعی، ساختگی",
+          "translationEn": "made by people rather than nature",
+          "faReading": "آرتیفیشال"
+        }
+      ]
+    },
+    {
+      "lexemeId": "en:nowadays",
+      "lemma": "nowadays",
+      "normalizedKey": "nowadays",
+      "translationFa": "امروزه، این روزها",
+      "translationEn": "Nowadays means at the present time.",
+      "ipa": "/náuǝdèiz/",
+      "faReading": "ناَدس",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Nowadays, not so many people smoke.",
+        "translationFa": "نمونه‌ای برای کاربرد «nowadays» در معنای «امروزه، این روزها».",
+        "translationEn": "Nowadays, not so many people smoke."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:participant",
+      "lemma": "participant",
+      "normalizedKey": "participant",
+      "translationFa": "شرکت‌کننده",
+      "translationEn": "someone who joins in a social event or competition.",
+      "ipa": "/pɑ:rtísǝpent/",
+      "faReading": "پتایکایپاَنت",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "There were thousands of participants in this year's marathon.",
+        "translationFa": "نمونه‌ای برای کاربرد «participant» در معنای «شرکت‌کننده».",
+        "translationEn": "There were thousands of participants in this year's marathon."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:ritual",
+      "lemma": "ritual",
+      "normalizedKey": "ritual",
+      "translationFa": "آیین، رسم",
+      "translationEn": "a formal custom that people do regularly.",
+      "ipa": "/rítʃuǝl/",
+      "faReading": "رایتاَاَل",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Ken was very interested to learn about the religious rituals of the natives.",
+        "translationFa": "نمونه‌ای برای کاربرد «ritual» در معنای «آیین، رسم».",
+        "translationEn": "Ken was very interested to learn about the religious rituals of the natives."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:spoken",
+      "lemma": "spoken",
+      "normalizedKey": "spoken",
+      "translationFa": "گفتاری، شفاهی",
+      "translationEn": "Spoken language is what we say.",
+      "ipa": "/spóukǝn/",
+      "faReading": "سپاُکاِن",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "We cannot take back what has been spoken.",
+        "translationFa": "نمونه‌ای برای کاربرد «spoken» در معنای «گفتاری، شفاهی».",
+        "translationEn": "We cannot take back what has been spoken."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:sport",
+      "lemma": "sport",
+      "normalizedKey": "sport",
+      "translationFa": "ورزش، بازی ورزشی",
+      "translationEn": "active outdoor physical play following fair team rules",
+      "ipa": "/spɔːt/",
+      "faReading": "اسپورت",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Respectful sport teaches patience, teamwork, and joyful recovery.",
+        "translationFa": "ورزش باادب شکیبایی، کار تیمی و بازیابی شاد را می‌آموزد.",
+        "translationEn": "Respectful sport teaches patience, teamwork, and joyful recovery."
+      },
+      "synonyms": [
+        {
+          "text": "athletics",
+          "translationFa": "دو و میدانی، ورزش‌ها",
+          "translationEn": "track, field, and physical sports",
+          "faReading": "اَثلِتیکس"
+        },
+        {
+          "text": "game",
+          "translationFa": "بازی، مسابقه",
+          "translationEn": "an organized playful activity or sport with rules",
+          "faReading": "گِیم"
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:surprised",
+      "lemma": "surprised",
+      "normalizedKey": "surprised",
+      "translationFa": "متعجب، شگفت‌زده",
+      "translationEn": "You are surprised when something unexpected happens.",
+      "ipa": "/sərpráizd/",
+      "faReading": "سپرایساِد",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "He didn't appear at all surprised when he read the article.",
+        "translationFa": "نمونه‌ای برای کاربرد «surprised» در معنای «متعجب، شگفت‌زده».",
+        "translationEn": "He didn't appear at all surprised when he read the article."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:tense",
+      "lemma": "tense",
+      "normalizedKey": "tense",
+      "translationFa": "پراضطراب، متشنج، کشیده",
+      "translationEn": "stretched tight or nervous with worry",
+      "ipa": "/tens/",
+      "faReading": "تِنس",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "Gentle breathing calms tense faces before tricky final auditions.",
+        "translationFa": "نفس کشیدن آرام پیش از آزمون‌های دشوار نهایی چهره‌های مضطرب را آرام می‌کند.",
+        "translationEn": "Gentle breathing calms tense faces before tricky final auditions."
+      },
+      "synonyms": [
+        {
+          "text": "anxious",
+          "translationFa": "نگران، مضطرب",
+          "translationEn": "worried or uneasy",
+          "faReading": "اَنکشِس"
+        },
+        {
+          "text": "tight",
+          "translationFa": "محکم، کیپ، تنگ",
+          "translationEn": "fastened firmly without slack",
+          "faReading": "تایت"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "calm",
+          "translationFa": "آرام، خونسرد، ساکت",
+          "translationEn": "peaceful, quiet, and free from excitement or anger",
+          "faReading": "کام"
+        },
+        {
+          "text": "relaxed",
+          "translationFa": "آرام، غیررسمی",
+          "translationEn": "free from tension or formality",
+          "faReading": "ری‌لَکست"
+        }
+      ]
+    },
+    {
+      "lexemeId": "en:totally",
+      "lemma": "totally",
+      "normalizedKey": "totally",
+      "translationFa": "کاملاً، به‌طور کامل",
+      "translationEn": "If you totally agree, you agree with everything just said.",
+      "ipa": "/tóutǝli/",
+      "faReading": "تاُتاَللی",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "I am totally against that.",
+        "translationFa": "نمونه‌ای برای کاربرد «totally» در معنای «کاملاً، به‌طور کامل».",
+        "translationEn": "I am totally against that."
+      },
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "lexemeId": "en:vague",
+      "lemma": "vague",
+      "normalizedKey": "vague",
+      "translationFa": "مبهم، نامشخص",
+      "translationEn": "not clear or definite",
+      "ipa": "/veɪɡ/",
+      "faReading": "وِیگ",
+      "partFa": "واژه",
+      "partEn": "word",
+      "tone": "blue",
+      "example": {
+        "text": "His answer was vague and unhelpful.",
+        "translationFa": "پاسخش مبهم و بی‌فایده بود.",
+        "translationEn": "His answer was vague and unhelpful."
+      },
+      "synonyms": [
+        {
+          "text": "unclear",
+          "translationFa": "نامعلوم، گنگ، مبهم",
+          "translationEn": "vague, cloudy, or hard to read or hear cleanly",
+          "faReading": "آن‌کلیر"
+        },
+        {
+          "text": "hazy",
+          "translationFa": "مه‌آلود، مبهم",
+          "translationEn": "covered with haze; unclear",
+          "faReading": "هِیزی"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "clear",
+          "translationFa": "شفاف، روشن، آشکار",
+          "translationEn": "easy to see through or easy to understand",
+          "faReading": "کلیر",
+          "lexemeId": "en:clear"
+        },
+        {
+          "text": "definite",
+          "translationFa": "قطعی، مشخص",
+          "translationEn": "clearly stated or certain",
+          "faReading": "دِفِنِت"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "word-classes",
+      "conceptId": "en:parts-of-speech",
+      "tagFa": "شناخت نقش واژه",
+      "tagEn": "Parts of speech",
+      "titleFa": "از نقش دستوری به کاربرد واژه برسیم",
+      "titleEn": "Use part of speech to understand a word",
+      "bodyFa": "برچسب اسم، فعل، صفت یا قید کمک می‌کند جایگاه واژه را در جمله تشخیص دهیم. معنی را همیشه با بافت جمله بررسی کنید.",
+      "bodyEn": "The noun, verb, adjective, or adverb label helps you predict where a word fits. Check its meaning in the complete sentence.",
+      "example": {
+        "text": "The word “apart” means when people or things are apart, they are not next to each other.",
+        "translationFa": "واژهٔ «apart» به معنی «جدا، دور از هم» است.",
+        "translationEn": "The word “apart” means when people or things are apart, they are not next to each other."
+      },
+      "lineIds": [
+        "line-1",
+        "line-2",
+        "line-3",
+        "line-4"
+      ],
+      "takeawayFa": "هم معنی و هم نقش دستوری را یادداشت کنید؛ یک واژه ممکن است بیش از یک نقش داشته باشد.",
+      "takeawayEn": "Learn both meaning and part of speech; a word can have more than one grammatical role.",
+      "check": {
+        "promptFa": "پیش از انتخاب معنی، چه چیزی را در مدخل واژه بررسی می‌کنیم؟",
+        "promptEn": "What should you check before choosing a dictionary meaning?",
+        "answerFa": "نقش دستوری و بافت جمله",
+        "answerEn": "Part of speech and sentence context"
+      }
+    },
+    {
+      "id": "context-clues",
+      "conceptId": "en:context-clues",
+      "tagFa": "حدس از بافت",
+      "tagEn": "Context clues",
+      "titleFa": "معنی را از جمله حدس بزنید",
+      "titleEn": "Infer meaning from context",
+      "bodyFa": "واژه‌های اطراف، مثال و موضوع متن سرنخ می‌دهند؛ بعد حدس خود را با تعریف و ترجمهٔ کارت واژگان مقایسه کنید.",
+      "bodyEn": "Nearby words, examples, and the topic provide clues. Compare your guess with the vocabulary card definition afterward.",
+      "example": {
+        "text": "Read the complete example before deciding what a new word means.",
+        "translationFa": "پیش از تصمیم‌گیری دربارهٔ معنی واژهٔ تازه، مثال کامل را بخوانید.",
+        "translationEn": "Read all of the example before deciding on a new word's meaning."
+      },
+      "lineIds": [
+        "line-5",
+        "line-6",
+        "line-7",
+        "line-8"
+      ],
+      "takeawayFa": "از یک نشانهٔ تنها نتیجه نگیرید؛ جملهٔ کامل را بخوانید.",
+      "takeawayEn": "Do not rely on one clue; read the whole sentence.",
+      "check": {
+        "promptFa": "برای بررسی حدس واژگانی چه چیزی را می‌خوانیم؟",
+        "promptEn": "What should you read to verify a vocabulary guess?",
+        "answerFa": "تعریف و بافت جمله",
+        "answerEn": "The definition and sentence context"
+      }
+    },
+    {
+      "id": "spaced-review",
+      "conceptId": "en:spaced-repetition",
+      "tagFa": "مرور واژگان",
+      "tagEn": "Vocabulary review",
+      "titleFa": "مرور کوتاه و منظم",
+      "titleEn": "Short, regular review",
+      "bodyFa": "پس از یادگیری، معنی را بپوشانید و خودتان به یاد بیاورید؛ سپس واژه را در جمله‌ای تازه به کار ببرید.",
+      "bodyEn": "After learning a word, cover its meaning and recall it from memory; then use it in a new sentence.",
+      "example": {
+        "text": "Review five words today, and test yourself again tomorrow.",
+        "translationFa": "امروز پنج واژه را مرور کن و فردا دوباره خودت را بیازما.",
+        "translationEn": "Study five words today and test yourself again tomorrow."
+      },
+      "lineIds": [
+        "line-9",
+        "line-10",
+        "line-11",
+        "line-12"
+      ],
+      "takeawayFa": "یادآوری فعال و مرور فاصله‌دار از بازخوانیِ صرف مؤثرتر است.",
+      "takeawayEn": "Active recall and spaced review are more effective than rereading alone.",
+      "check": {
+        "promptFa": "پس از پوشاندن معنی چه کاری انجام می‌دهیم؟",
+        "promptEn": "What do you do after covering the meaning?",
+        "answerFa": "معنی را از حافظه به یاد می‌آوریم.",
+        "answerEn": "Recall the meaning from memory."
+      }
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom-learn-by-heart",
+      "text": "learn something by heart",
+      "translationFa": "چیزی را از بر کردن",
+      "translationEn": "to memorize something completely",
+      "contextFa": "عبارتی افزوده برای تمرین گفتار روزمره؛ جزو ۲۰ سرواژهٔ اصلی این واحد نیست.",
+      "contextEn": "Supplementary everyday expression; it is not one of this unit's 20 target headwords.",
+      "lineId": "line-21"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "sentence-target-1",
+      "text": "The word “apart” means when people or things are apart, they are not next to each other.",
+      "translationFa": "واژهٔ «apart» به معنی «جدا، دور از هم» است.",
+      "translationEn": "The word “apart” means when people or things are apart, they are not next to each other.",
+      "contextFa": "جملهٔ مرور برای فهم معنی واژه در بافت آموزشی.",
+      "contextEn": "A review sentence that states the target word's meaning in a learning context.",
+      "lineId": "line-1"
+    },
+    {
+      "id": "sentence-target-2",
+      "text": "The word “attribute” means a characteristic of a person or thing.",
+      "translationFa": "واژهٔ «attribute» به معنی «ویژگی؛ نسبت دادن» است.",
+      "translationEn": "The word “attribute” means a characteristic of a person or thing.",
+      "contextFa": "جملهٔ مرور برای فهم معنی واژه در بافت آموزشی.",
+      "contextEn": "A review sentence that states the target word's meaning in a learning context.",
+      "lineId": "line-2"
+    }
+  ],
+  "vocabularyTables": [
+    {
+      "titleFa": "۲۰ واژهٔ اصلی Unit 06",
+      "titleEn": "Unit 06 — 20 Core Words",
+      "columns": [
+        {
+          "fa": "واژه",
+          "en": "Word"
+        },
+        {
+          "fa": "نقش دستوری",
+          "en": "Part of speech"
+        },
+        {
+          "fa": "معنی فارسی",
+          "en": "Persian meaning"
+        },
+        {
+          "fa": "در جملهٔ درس",
+          "en": "In lesson"
+        }
+      ],
+      "rows": [
+        [
+          "apart",
+          "واژه",
+          {
+            "fa": "جدا، دور از هم",
+            "en": "When people or things are apart, they are not next to each other."
+          },
+          "✓"
+        ],
+        [
+          "attribute",
+          "واژه",
+          {
+            "fa": "ویژگی؛ نسبت دادن",
+            "en": "a characteristic of a person or thing."
+          },
+          "✓"
+        ],
+        [
+          "bilingual",
+          "واژه",
+          {
+            "fa": "دوزبانه",
+            "en": "A bilingual person can speak two languages."
+          },
+          "✓"
+        ],
+        [
+          "completely",
+          "واژه",
+          {
+            "fa": "کاملاً، به‌طور کامل",
+            "en": "totally; in every detail"
+          },
+          "✓"
+        ],
+        [
+          "dash",
+          "واژه",
+          {
+            "fa": "با شتاب دویدن؛ خط تیره",
+            "en": "To dash means to run or move quickly."
+          },
+          "✓"
+        ],
+        [
+          "disgust",
+          "واژه",
+          {
+            "fa": "انزجار؛ منزجر کردن",
+            "en": "a feeling of distaste and anger caused by something rude or unpleasant."
+          },
+          "✓"
+        ],
+        [
+          "fashionable",
+          "واژه",
+          {
+            "fa": "مد روز، شیک",
+            "en": "Something fashionable is what people like to wear and do now."
+          },
+          "✓"
+        ],
+        [
+          "foreign",
+          "واژه",
+          {
+            "fa": "خارجی، بیگانه",
+            "en": "coming from or belonging to another country or language"
+          },
+          "✓"
+        ],
+        [
+          "gulf",
+          "واژه",
+          {
+            "fa": "خلیج؛ شکاف بزرگ",
+            "en": "a gap between people who do not understand each other."
+          },
+          "✓"
+        ],
+        [
+          "mirror",
+          "واژه",
+          {
+            "fa": "آینه‌وار بازتاب دادن، منعکس کردن",
+            "en": "to reflect clear shapes, calm sky, or earnest truth faithfully"
+          },
+          "✓"
+        ],
+        [
+          "natural",
+          "واژه",
+          {
+            "fa": "طبیعی، ذاتی",
+            "en": "coming from nature rather than artificial manufacture"
+          },
+          "✓"
+        ],
+        [
+          "nowadays",
+          "واژه",
+          {
+            "fa": "امروزه، این روزها",
+            "en": "Nowadays means at the present time."
+          },
+          "✓"
+        ],
+        [
+          "participant",
+          "واژه",
+          {
+            "fa": "شرکت‌کننده",
+            "en": "someone who joins in a social event or competition."
+          },
+          "✓"
+        ],
+        [
+          "ritual",
+          "واژه",
+          {
+            "fa": "آیین، رسم",
+            "en": "a formal custom that people do regularly."
+          },
+          "✓"
+        ],
+        [
+          "spoken",
+          "واژه",
+          {
+            "fa": "گفتاری، شفاهی",
+            "en": "Spoken language is what we say."
+          },
+          "✓"
+        ],
+        [
+          "sport",
+          "واژه",
+          {
+            "fa": "ورزش، بازی ورزشی",
+            "en": "active outdoor physical play following fair team rules"
+          },
+          "✓"
+        ],
+        [
+          "surprised",
+          "واژه",
+          {
+            "fa": "متعجب، شگفت‌زده",
+            "en": "You are surprised when something unexpected happens."
+          },
+          "✓"
+        ],
+        [
+          "tense",
+          "واژه",
+          {
+            "fa": "پراضطراب، متشنج، کشیده",
+            "en": "stretched tight or nervous with worry"
+          },
+          "✓"
+        ],
+        [
+          "totally",
+          "واژه",
+          {
+            "fa": "کاملاً، به‌طور کامل",
+            "en": "If you totally agree, you agree with everything just said."
+          },
+          "✓"
+        ],
+        [
+          "vague",
+          "واژه",
+          {
+            "fa": "مبهم، نامشخص",
+            "en": "not clear or definite"
+          },
+          "✓"
+        ]
+      ],
+      "rowHeader": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «apart» کدام است؟",
+      "promptEn": "What does “apart” mean?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-2",
+          "fa": "با شتاب دویدن؛ خط تیره",
+          "en": "To dash means to run or move quickly."
+        },
+        {
+          "id": "o-3",
+          "fa": "آینه‌وار بازتاب دادن، منعکس کردن",
+          "en": "to reflect clear shapes, calm sky, or earnest truth faithfully"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "«apart» به معنی «جدا، دور از هم» است.",
+      "explanationEn": "“apart” means: When people or things are apart, they are not next to each other.",
+      "lineId": "line-1",
+      "relatedLexemeIds": [
+        "en:apart"
+      ]
+    },
+    {
+      "id": "q-2",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «attribute» کدام است؟",
+      "promptEn": "What does “attribute” mean?",
+      "options": [
+        {
+          "id": "o-2",
+          "fa": "خارجی، بیگانه",
+          "en": "coming from or belonging to another country or language"
+        },
+        {
+          "id": "o-3",
+          "fa": "متعجب، شگفت‌زده",
+          "en": "You are surprised when something unexpected happens."
+        },
+        {
+          "id": "o-1",
+          "fa": "ویژگی؛ نسبت دادن",
+          "en": "a characteristic of a person or thing."
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "«attribute» به معنی «ویژگی؛ نسبت دادن» است.",
+      "explanationEn": "“attribute” means: a characteristic of a person or thing.",
+      "lineId": "line-2",
+      "relatedLexemeIds": [
+        "en:attribute"
+      ]
+    },
+    {
+      "id": "q-3",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «bilingual» کدام است؟",
+      "promptEn": "What does “bilingual” mean?",
+      "options": [
+        {
+          "id": "o-3",
+          "fa": "با شتاب دویدن؛ خط تیره",
+          "en": "To dash means to run or move quickly."
+        },
+        {
+          "id": "o-1",
+          "fa": "دوزبانه",
+          "en": "A bilingual person can speak two languages."
+        },
+        {
+          "id": "o-2",
+          "fa": "طبیعی، ذاتی",
+          "en": "coming from nature rather than artificial manufacture"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "«bilingual» به معنی «دوزبانه» است.",
+      "explanationEn": "“bilingual” means: A bilingual person can speak two languages.",
+      "lineId": "line-3",
+      "relatedLexemeIds": [
+        "en:bilingual"
+      ]
+    },
+    {
+      "id": "q-4",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «completely» کدام است؟",
+      "promptEn": "What does “completely” mean?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "کاملاً، به‌طور کامل",
+          "en": "totally; in every detail"
+        },
+        {
+          "id": "o-2",
+          "fa": "آیین، رسم",
+          "en": "a formal custom that people do regularly."
+        },
+        {
+          "id": "o-3",
+          "fa": "امروزه، این روزها",
+          "en": "Nowadays means at the present time."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "«completely» به معنی «کاملاً، به‌طور کامل» است.",
+      "explanationEn": "“completely” means: totally; in every detail",
+      "lineId": "line-4",
+      "relatedLexemeIds": [
+        "en:completely"
+      ]
+    },
+    {
+      "id": "q-5",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «dash» کدام است؟",
+      "promptEn": "What does “dash” mean?",
+      "options": [
+        {
+          "id": "o-2",
+          "fa": "متعجب، شگفت‌زده",
+          "en": "You are surprised when something unexpected happens."
+        },
+        {
+          "id": "o-3",
+          "fa": "کاملاً، به‌طور کامل",
+          "en": "If you totally agree, you agree with everything just said."
+        },
+        {
+          "id": "o-1",
+          "fa": "با شتاب دویدن؛ خط تیره",
+          "en": "To dash means to run or move quickly."
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "«dash» به معنی «با شتاب دویدن؛ خط تیره» است.",
+      "explanationEn": "“dash” means: To dash means to run or move quickly.",
+      "lineId": "line-5",
+      "relatedLexemeIds": [
+        "en:dash"
+      ]
+    },
+    {
+      "id": "q-6",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «disgust» کدام است؟",
+      "promptEn": "What does “disgust” mean?",
+      "options": [
+        {
+          "id": "o-3",
+          "fa": "مد روز، شیک",
+          "en": "Something fashionable is what people like to wear and do now."
+        },
+        {
+          "id": "o-1",
+          "fa": "انزجار؛ منزجر کردن",
+          "en": "a feeling of distaste and anger caused by something rude or unpleasant."
+        },
+        {
+          "id": "o-2",
+          "fa": "مبهم، نامشخص",
+          "en": "not clear or definite"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "«disgust» به معنی «انزجار؛ منزجر کردن» است.",
+      "explanationEn": "“disgust” means: a feeling of distaste and anger caused by something rude or unpleasant.",
+      "lineId": "line-6",
+      "relatedLexemeIds": [
+        "en:disgust"
+      ]
+    },
+    {
+      "id": "q-7",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «fashionable» کدام است؟",
+      "promptEn": "What does “fashionable” mean?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "مد روز، شیک",
+          "en": "Something fashionable is what people like to wear and do now."
+        },
+        {
+          "id": "o-2",
+          "fa": "دوزبانه",
+          "en": "A bilingual person can speak two languages."
+        },
+        {
+          "id": "o-3",
+          "fa": "آیین، رسم",
+          "en": "a formal custom that people do regularly."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "«fashionable» به معنی «مد روز، شیک» است.",
+      "explanationEn": "“fashionable” means: Something fashionable is what people like to wear and do now.",
+      "lineId": "line-7",
+      "relatedLexemeIds": [
+        "en:fashionable"
+      ]
+    },
+    {
+      "id": "q-8",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «foreign» کدام است؟",
+      "promptEn": "What does “foreign” mean?",
+      "options": [
+        {
+          "id": "o-2",
+          "fa": "انزجار؛ منزجر کردن",
+          "en": "a feeling of distaste and anger caused by something rude or unpleasant."
+        },
+        {
+          "id": "o-3",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-1",
+          "fa": "خارجی، بیگانه",
+          "en": "coming from or belonging to another country or language"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "«foreign» به معنی «خارجی، بیگانه» است.",
+      "explanationEn": "“foreign” means: coming from or belonging to another country or language",
+      "lineId": "line-8",
+      "relatedLexemeIds": [
+        "en:foreign"
+      ]
+    },
+    {
+      "id": "q-9",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «gulf» کدام است؟",
+      "promptEn": "What does “gulf” mean?",
+      "options": [
+        {
+          "id": "o-3",
+          "fa": "خارجی، بیگانه",
+          "en": "coming from or belonging to another country or language"
+        },
+        {
+          "id": "o-1",
+          "fa": "خلیج؛ شکاف بزرگ",
+          "en": "a gap between people who do not understand each other."
+        },
+        {
+          "id": "o-2",
+          "fa": "آینه‌وار بازتاب دادن، منعکس کردن",
+          "en": "to reflect clear shapes, calm sky, or earnest truth faithfully"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "«gulf» به معنی «خلیج؛ شکاف بزرگ» است.",
+      "explanationEn": "“gulf” means: a gap between people who do not understand each other.",
+      "lineId": "line-9",
+      "relatedLexemeIds": [
+        "en:gulf"
+      ]
+    },
+    {
+      "id": "q-10",
+      "type": "choice",
+      "skillFa": "معنی واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «mirror» کدام است؟",
+      "promptEn": "What does “mirror” mean?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "آینه‌وار بازتاب دادن، منعکس کردن",
+          "en": "to reflect clear shapes, calm sky, or earnest truth faithfully"
+        },
+        {
+          "id": "o-2",
+          "fa": "شرکت‌کننده",
+          "en": "someone who joins in a social event or competition."
+        },
+        {
+          "id": "o-3",
+          "fa": "ورزش، بازی ورزشی",
+          "en": "active outdoor physical play following fair team rules"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "«mirror» به معنی «آینه‌وار بازتاب دادن، منعکس کردن» است.",
+      "explanationEn": "“mirror” means: to reflect clear shapes, calm sky, or earnest truth faithfully",
+      "lineId": "line-10",
+      "relatedLexemeIds": [
+        "en:mirror"
+      ]
+    },
+    {
+      "id": "q-11",
+      "type": "choice",
+      "skillFa": "کاربرد واژه",
+      "skillEn": "Word in context",
+      "promptFa": "کدام واژه با معنی «طبیعی، ذاتی» سازگار است؟",
+      "promptEn": "Choose the word that matches “طبیعی، ذاتی”.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "طبیعی، ذاتی",
+          "en": "coming from nature rather than artificial manufacture"
+        },
+        {
+          "id": "o-2",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-3",
+          "fa": "ویژگی؛ نسبت دادن",
+          "en": "a characteristic of a person or thing."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "پاسخ درست «natural» است.",
+      "explanationEn": "The target word is “natural”.",
+      "lineId": "line-11",
+      "relatedLexemeIds": [
+        "en:natural"
+      ]
+    },
+    {
+      "id": "q-12",
+      "type": "choice",
+      "skillFa": "کاربرد واژه",
+      "skillEn": "Word in context",
+      "promptFa": "کدام واژه با معنی «امروزه، این روزها» سازگار است؟",
+      "promptEn": "Choose the word that matches “امروزه، این روزها”.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "امروزه، این روزها",
+          "en": "Nowadays means at the present time."
+        },
+        {
+          "id": "o-2",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-3",
+          "fa": "ویژگی؛ نسبت دادن",
+          "en": "a characteristic of a person or thing."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "پاسخ درست «nowadays» است.",
+      "explanationEn": "The target word is “nowadays”.",
+      "lineId": "line-12",
+      "relatedLexemeIds": [
+        "en:nowadays"
+      ]
+    },
+    {
+      "id": "q-13",
+      "type": "choice",
+      "skillFa": "کاربرد واژه",
+      "skillEn": "Word in context",
+      "promptFa": "کدام واژه با معنی «شرکت‌کننده» سازگار است؟",
+      "promptEn": "Choose the word that matches “شرکت‌کننده”.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "شرکت‌کننده",
+          "en": "someone who joins in a social event or competition."
+        },
+        {
+          "id": "o-2",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-3",
+          "fa": "ویژگی؛ نسبت دادن",
+          "en": "a characteristic of a person or thing."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "پاسخ درست «participant» است.",
+      "explanationEn": "The target word is “participant”.",
+      "lineId": "line-13",
+      "relatedLexemeIds": [
+        "en:participant"
+      ]
+    },
+    {
+      "id": "q-14",
+      "type": "choice",
+      "skillFa": "کاربرد واژه",
+      "skillEn": "Word in context",
+      "promptFa": "کدام واژه با معنی «آیین، رسم» سازگار است؟",
+      "promptEn": "Choose the word that matches “آیین، رسم”.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "آیین، رسم",
+          "en": "a formal custom that people do regularly."
+        },
+        {
+          "id": "o-2",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-3",
+          "fa": "ویژگی؛ نسبت دادن",
+          "en": "a characteristic of a person or thing."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "پاسخ درست «ritual» است.",
+      "explanationEn": "The target word is “ritual”.",
+      "lineId": "line-14",
+      "relatedLexemeIds": [
+        "en:ritual"
+      ]
+    },
+    {
+      "id": "q-15",
+      "type": "choice",
+      "skillFa": "کاربرد واژه",
+      "skillEn": "Word in context",
+      "promptFa": "کدام واژه با معنی «گفتاری، شفاهی» سازگار است؟",
+      "promptEn": "Choose the word that matches “گفتاری، شفاهی”.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "گفتاری، شفاهی",
+          "en": "Spoken language is what we say."
+        },
+        {
+          "id": "o-2",
+          "fa": "جدا، دور از هم",
+          "en": "When people or things are apart, they are not next to each other."
+        },
+        {
+          "id": "o-3",
+          "fa": "ویژگی؛ نسبت دادن",
+          "en": "a characteristic of a person or thing."
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "پاسخ درست «spoken» است.",
+      "explanationEn": "The target word is “spoken”.",
+      "lineId": "line-15",
+      "relatedLexemeIds": [
+        "en:spoken"
+      ]
+    }
+  ],
+  "highlights": {
+    "vocabulary": [
+      {
+        "lexemeId": "en:apart",
+        "reasonFa": "واژهٔ اصلی واحد و بخشی از فهرست ۲۰ واژه‌ای: جدا، دور از هم.",
+        "reasonEn": "One of the 20 target headwords in this unit."
+      },
+      {
+        "lexemeId": "en:attribute",
+        "reasonFa": "واژهٔ اصلی واحد و بخشی از فهرست ۲۰ واژه‌ای: ویژگی؛ نسبت دادن.",
+        "reasonEn": "One of the 20 target headwords in this unit."
+      },
+      {
+        "lexemeId": "en:bilingual",
+        "reasonFa": "واژهٔ اصلی واحد و بخشی از فهرست ۲۰ واژه‌ای: دوزبانه.",
+        "reasonEn": "One of the 20 target headwords in this unit."
+      },
+      {
+        "lexemeId": "en:completely",
+        "reasonFa": "واژهٔ اصلی واحد و بخشی از فهرست ۲۰ واژه‌ای: کاملاً، به‌طور کامل.",
+        "reasonEn": "One of the 20 target headwords in this unit."
+      },
+      {
+        "lexemeId": "en:dash",
+        "reasonFa": "واژهٔ اصلی واحد و بخشی از فهرست ۲۰ واژه‌ای: با شتاب دویدن؛ خط تیره.",
+        "reasonEn": "One of the 20 target headwords in this unit."
+      }
+    ],
+    "grammar": [
+      {
+        "grammarId": "word-classes",
+        "reasonFa": "کمک می‌کند نقش دستوری و جایگاه واژه را تشخیص دهیم.",
+        "reasonEn": "Helps identify a word's grammatical role and sentence position."
+      },
+      {
+        "grammarId": "context-clues",
+        "reasonFa": "راهبرد کاربردی برای حدس معنی واژه در متن.",
+        "reasonEn": "A useful strategy for inferring meaning from context."
+      }
+    ],
+    "idioms": [
+      {
+        "idiomId": "idiom-learn-by-heart",
+        "reasonFa": "عبارت تکمیلی برای تمرین زبان روزمره.",
+        "reasonEn": "Supplementary expression for everyday English practice."
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "sentence-target-1",
+        "reasonFa": "جملهٔ راهنمای کاربرد واژهٔ نخست.",
+        "reasonEn": "An anchor sentence for the first target word."
+      }
+    ]
+  },
+  "story": {
+    "title": "The Word Wall — Unit 6: The Twins",
+    "pages": [
+      {
+        "id": "page-1",
+        "lines": [
+          {
+            "id": "story-1-1",
+            "text": "On Monday, Sara's class began a small project about the unit topic.",
+            "translationFa": "روز دوشنبه، کلاس سارا پروژهٔ کوچکی دربارهٔ موضوع «Unit 6: The Twins» را آغاز کرد.",
+            "translationEn": "On Monday, Sara's class began a small project about the unit topic.",
+            "tokens": [
+              {
+                "surface": "On",
+                "translationFa": "On",
+                "translationEn": "On"
+              },
+              {
+                "surface": "Monday",
+                "translationFa": "Monday",
+                "translationEn": "Monday"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "Sara's",
+                "translationFa": "Sara's",
+                "translationEn": "Sara's"
+              },
+              {
+                "surface": "class",
+                "translationFa": "class",
+                "translationEn": "class"
+              },
+              {
+                "surface": "began",
+                "translationFa": "began",
+                "translationEn": "began"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "small",
+                "translationFa": "small",
+                "translationEn": "small"
+              },
+              {
+                "surface": "project",
+                "translationFa": "project",
+                "translationEn": "project"
+              },
+              {
+                "surface": "about",
+                "translationFa": "about",
+                "translationEn": "about"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "unit",
+                "translationFa": "unit",
+                "translationEn": "unit"
+              },
+              {
+                "surface": "topic",
+                "translationFa": "topic",
+                "translationEn": "topic"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-2",
+            "text": "Their teacher asked the learners to review all twenty words in Unit 06.",
+            "translationFa": "معلم از زبان‌آموزان خواست هر بیست واژهٔ Unit 06 را مرور کنند.",
+            "translationEn": "Their teacher asked the learners to review all twenty words in Unit 06.",
+            "tokens": [
+              {
+                "surface": "Their",
+                "translationFa": "Their",
+                "translationEn": "Their"
+              },
+              {
+                "surface": "teacher",
+                "translationFa": "teacher",
+                "translationEn": "teacher"
+              },
+              {
+                "surface": "asked",
+                "translationFa": "asked",
+                "translationEn": "asked"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "learners",
+                "translationFa": "learners",
+                "translationEn": "learners"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": "all",
+                "translationFa": "all",
+                "translationEn": "all"
+              },
+              {
+                "surface": "twenty",
+                "translationFa": "twenty",
+                "translationEn": "twenty"
+              },
+              {
+                "surface": "words",
+                "translationFa": "words",
+                "translationEn": "words"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "Unit",
+                "translationFa": "Unit",
+                "translationEn": "Unit"
+              },
+              {
+                "surface": "06",
+                "translationFa": "06",
+                "translationEn": "06"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-3",
+            "text": "They made cards, shared ideas, and planned a display for the school library.",
+            "translationFa": "آن‌ها کارت ساختند، ایده‌هایشان را به اشتراک گذاشتند و برای کتابخانهٔ مدرسه نمایشگاهی چیدند.",
+            "translationEn": "They made cards, shared ideas, and planned a display for the school library.",
+            "tokens": [
+              {
+                "surface": "They",
+                "translationFa": "They",
+                "translationEn": "They"
+              },
+              {
+                "surface": "made",
+                "translationFa": "made",
+                "translationEn": "made"
+              },
+              {
+                "surface": "cards",
+                "translationFa": "cards",
+                "translationEn": "cards"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "shared",
+                "translationFa": "shared",
+                "translationEn": "shared"
+              },
+              {
+                "surface": "ideas",
+                "translationFa": "ideas",
+                "translationEn": "ideas"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "planned",
+                "translationFa": "planned",
+                "translationEn": "planned"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "display",
+                "translationFa": "display",
+                "translationEn": "display"
+              },
+              {
+                "surface": "for",
+                "translationFa": "for",
+                "translationEn": "for"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "school",
+                "translationFa": "school",
+                "translationEn": "school"
+              },
+              {
+                "surface": "library",
+                "translationFa": "library",
+                "translationEn": "library"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-4",
+            "text": "The group added “apart” to a card and discussed its meaning: جدا، دور از هم.",
+            "translationFa": "گروه «apart» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «جدا، دور از هم».",
+            "translationEn": "The group added “apart” to a card and discussed its meaning: جدا، دور از هم.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "apart",
+                "translationFa": "گروه «apart» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «جدا، دور از هم».",
+                "translationEn": "meaning of apart",
+                "lexemeId": "en:apart"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "،",
+                "translationFa": "،",
+                "translationEn": "،"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-5",
+            "text": "Sara read “attribute” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «attribute» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “attribute” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "attribute",
+                "translationFa": "سارا واژهٔ «attribute» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of attribute",
+                "lexemeId": "en:attribute"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-6",
+            "text": "Her partner checked “bilingual” in the word list and explained it to the team.",
+            "translationFa": "هم‌گروهی‌اش «bilingual» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+            "translationEn": "Her partner checked “bilingual” in the word list and explained it to the team.",
+            "tokens": [
+              {
+                "surface": "Her",
+                "translationFa": "Her",
+                "translationEn": "Her"
+              },
+              {
+                "surface": "partner",
+                "translationFa": "partner",
+                "translationEn": "partner"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "bilingual",
+                "translationFa": "هم‌گروهی‌اش «bilingual» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+                "translationEn": "meaning of bilingual",
+                "lexemeId": "en:bilingual"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": "list",
+                "translationFa": "list",
+                "translationEn": "list"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "explained",
+                "translationFa": "explained",
+                "translationEn": "explained"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "team",
+                "translationFa": "team",
+                "translationEn": "team"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-7",
+            "text": "The group added “completely” to a card and discussed its meaning: کاملاً، به‌طور کامل.",
+            "translationFa": "گروه «completely» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «کاملاً، به‌طور کامل».",
+            "translationEn": "The group added “completely” to a card and discussed its meaning: کاملاً، به‌طور کامل.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "completely",
+                "translationFa": "گروه «completely» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «کاملاً، به‌طور کامل».",
+                "translationEn": "meaning of completely",
+                "lexemeId": "en:completely"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "ً",
+                "translationFa": "ً",
+                "translationEn": "ً"
+              },
+              {
+                "surface": "،",
+                "translationFa": "،",
+                "translationEn": "،"
+              },
+              {
+                "surface": "‌",
+                "translationFa": "‌",
+                "translationEn": "‌"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-8",
+            "text": "Sara read “dash” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «dash» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “dash” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "dash",
+                "translationFa": "سارا واژهٔ «dash» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of dash",
+                "lexemeId": "en:dash"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-1-9",
+            "text": "Her partner checked “disgust” in the word list and explained it to the team.",
+            "translationFa": "هم‌گروهی‌اش «disgust» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+            "translationEn": "Her partner checked “disgust” in the word list and explained it to the team.",
+            "tokens": [
+              {
+                "surface": "Her",
+                "translationFa": "Her",
+                "translationEn": "Her"
+              },
+              {
+                "surface": "partner",
+                "translationFa": "partner",
+                "translationEn": "partner"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "disgust",
+                "translationFa": "هم‌گروهی‌اش «disgust» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+                "translationEn": "meaning of disgust",
+                "lexemeId": "en:disgust"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": "list",
+                "translationFa": "list",
+                "translationEn": "list"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "explained",
+                "translationFa": "explained",
+                "translationEn": "explained"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "team",
+                "translationFa": "team",
+                "translationEn": "team"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "page-2",
+        "lines": [
+          {
+            "id": "story-2-1",
+            "text": "The group added “fashionable” to a card and discussed its meaning: مد روز، شیک.",
+            "translationFa": "گروه «fashionable» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «مد روز، شیک».",
+            "translationEn": "The group added “fashionable” to a card and discussed its meaning: مد روز، شیک.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "fashionable",
+                "translationFa": "گروه «fashionable» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «مد روز، شیک».",
+                "translationEn": "meaning of fashionable",
+                "lexemeId": "en:fashionable"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "،",
+                "translationFa": "،",
+                "translationEn": "،"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-2",
+            "text": "Sara read “foreign” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «foreign» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “foreign” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "foreign",
+                "translationFa": "سارا واژهٔ «foreign» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of foreign",
+                "lexemeId": "en:foreign"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-3",
+            "text": "Her partner checked “gulf” in the word list and explained it to the team.",
+            "translationFa": "هم‌گروهی‌اش «gulf» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+            "translationEn": "Her partner checked “gulf” in the word list and explained it to the team.",
+            "tokens": [
+              {
+                "surface": "Her",
+                "translationFa": "Her",
+                "translationEn": "Her"
+              },
+              {
+                "surface": "partner",
+                "translationFa": "partner",
+                "translationEn": "partner"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "gulf",
+                "translationFa": "هم‌گروهی‌اش «gulf» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+                "translationEn": "meaning of gulf",
+                "lexemeId": "en:gulf"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": "list",
+                "translationFa": "list",
+                "translationEn": "list"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "explained",
+                "translationFa": "explained",
+                "translationEn": "explained"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "team",
+                "translationFa": "team",
+                "translationEn": "team"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-4",
+            "text": "The group added “mirror” to a card and discussed its meaning: آینه‌وار بازتاب دادن، منعکس کردن.",
+            "translationFa": "گروه «mirror» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «آینه‌وار بازتاب دادن، منعکس کردن».",
+            "translationEn": "The group added “mirror” to a card and discussed its meaning: آینه‌وار بازتاب دادن، منعکس کردن.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "mirror",
+                "translationFa": "گروه «mirror» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «آینه‌وار بازتاب دادن، منعکس کردن».",
+                "translationEn": "meaning of mirror",
+                "lexemeId": "en:mirror"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "‌",
+                "translationFa": "‌",
+                "translationEn": "‌"
+              },
+              {
+                "surface": "،",
+                "translationFa": "،",
+                "translationEn": "،"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-5",
+            "text": "Sara read “natural” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «natural» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “natural” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "natural",
+                "translationFa": "سارا واژهٔ «natural» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of natural",
+                "lexemeId": "en:natural"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-6",
+            "text": "Her partner checked “nowadays” in the word list and explained it to the team.",
+            "translationFa": "هم‌گروهی‌اش «nowadays» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+            "translationEn": "Her partner checked “nowadays” in the word list and explained it to the team.",
+            "tokens": [
+              {
+                "surface": "Her",
+                "translationFa": "Her",
+                "translationEn": "Her"
+              },
+              {
+                "surface": "partner",
+                "translationFa": "partner",
+                "translationEn": "partner"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "nowadays",
+                "translationFa": "هم‌گروهی‌اش «nowadays» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+                "translationEn": "meaning of nowadays",
+                "lexemeId": "en:nowadays"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": "list",
+                "translationFa": "list",
+                "translationEn": "list"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "explained",
+                "translationFa": "explained",
+                "translationEn": "explained"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "team",
+                "translationFa": "team",
+                "translationEn": "team"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-7",
+            "text": "The group added “participant” to a card and discussed its meaning: شرکت‌کننده.",
+            "translationFa": "گروه «participant» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «شرکت‌کننده».",
+            "translationEn": "The group added “participant” to a card and discussed its meaning: شرکت‌کننده.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "participant",
+                "translationFa": "گروه «participant» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «شرکت‌کننده».",
+                "translationEn": "meaning of participant",
+                "lexemeId": "en:participant"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "‌",
+                "translationFa": "‌",
+                "translationEn": "‌"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-8",
+            "text": "Sara read “ritual” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «ritual» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “ritual” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "ritual",
+                "translationFa": "سارا واژهٔ «ritual» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of ritual",
+                "lexemeId": "en:ritual"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-2-9",
+            "text": "Her partner checked “spoken” in the word list and explained it to the team.",
+            "translationFa": "هم‌گروهی‌اش «spoken» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+            "translationEn": "Her partner checked “spoken” in the word list and explained it to the team.",
+            "tokens": [
+              {
+                "surface": "Her",
+                "translationFa": "Her",
+                "translationEn": "Her"
+              },
+              {
+                "surface": "partner",
+                "translationFa": "partner",
+                "translationEn": "partner"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "spoken",
+                "translationFa": "هم‌گروهی‌اش «spoken» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+                "translationEn": "meaning of spoken",
+                "lexemeId": "en:spoken"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": "list",
+                "translationFa": "list",
+                "translationEn": "list"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "explained",
+                "translationFa": "explained",
+                "translationEn": "explained"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "team",
+                "translationFa": "team",
+                "translationEn": "team"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "page-3",
+        "lines": [
+          {
+            "id": "story-3-1",
+            "text": "The group added “sport” to a card and discussed its meaning: ورزش، بازی ورزشی.",
+            "translationFa": "گروه «sport» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «ورزش، بازی ورزشی».",
+            "translationEn": "The group added “sport” to a card and discussed its meaning: ورزش، بازی ورزشی.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "sport",
+                "translationFa": "گروه «sport» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «ورزش، بازی ورزشی».",
+                "translationEn": "meaning of sport",
+                "lexemeId": "en:sport"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "،",
+                "translationFa": "،",
+                "translationEn": "،"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-2",
+            "text": "Sara read “surprised” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «surprised» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “surprised” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "surprised",
+                "translationFa": "سارا واژهٔ «surprised» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of surprised",
+                "lexemeId": "en:surprised"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-3",
+            "text": "Her partner checked “tense” in the word list and explained it to the team.",
+            "translationFa": "هم‌گروهی‌اش «tense» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+            "translationEn": "Her partner checked “tense” in the word list and explained it to the team.",
+            "tokens": [
+              {
+                "surface": "Her",
+                "translationFa": "Her",
+                "translationEn": "Her"
+              },
+              {
+                "surface": "partner",
+                "translationFa": "partner",
+                "translationEn": "partner"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "tense",
+                "translationFa": "هم‌گروهی‌اش «tense» را در فهرست واژه‌ها بررسی کرد و آن را برای گروه توضیح داد.",
+                "translationEn": "meaning of tense",
+                "lexemeId": "en:tense"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": "list",
+                "translationFa": "list",
+                "translationEn": "list"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "explained",
+                "translationFa": "explained",
+                "translationEn": "explained"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "team",
+                "translationFa": "team",
+                "translationEn": "team"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-4",
+            "text": "The group added “totally” to a card and discussed its meaning: کاملاً، به‌طور کامل.",
+            "translationFa": "گروه «totally» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «کاملاً، به‌طور کامل».",
+            "translationEn": "The group added “totally” to a card and discussed its meaning: کاملاً، به‌طور کامل.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "group",
+                "translationFa": "group",
+                "translationEn": "group"
+              },
+              {
+                "surface": "added",
+                "translationFa": "added",
+                "translationEn": "added"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "totally",
+                "translationFa": "گروه «totally» را روی کارتی نوشت و دربارهٔ معنایش گفت‌وگو کرد: «کاملاً، به‌طور کامل».",
+                "translationEn": "meaning of totally",
+                "lexemeId": "en:totally"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "card",
+                "translationFa": "card",
+                "translationEn": "card"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "discussed",
+                "translationFa": "discussed",
+                "translationEn": "discussed"
+              },
+              {
+                "surface": "its",
+                "translationFa": "its",
+                "translationEn": "its"
+              },
+              {
+                "surface": "meaning",
+                "translationFa": "meaning",
+                "translationEn": "meaning"
+              },
+              {
+                "surface": ":",
+                "translationFa": ":",
+                "translationEn": ":"
+              },
+              {
+                "surface": "ً",
+                "translationFa": "ً",
+                "translationEn": "ً"
+              },
+              {
+                "surface": "،",
+                "translationFa": "،",
+                "translationEn": "،"
+              },
+              {
+                "surface": "‌",
+                "translationFa": "‌",
+                "translationEn": "‌"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-5",
+            "text": "Sara read “vague” aloud, then used it in her vocabulary review.",
+            "translationFa": "سارا واژهٔ «vague» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+            "translationEn": "Sara read “vague” aloud, then used it in her vocabulary review.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "“",
+                "translationFa": "“",
+                "translationEn": "“"
+              },
+              {
+                "surface": "vague",
+                "translationFa": "سارا واژهٔ «vague» را با صدای بلند خواند و سپس آن را در مرور واژگانش به کار برد.",
+                "translationEn": "meaning of vague",
+                "lexemeId": "en:vague"
+              },
+              {
+                "surface": "”",
+                "translationFa": "”",
+                "translationEn": "”"
+              },
+              {
+                "surface": "aloud",
+                "translationFa": "aloud",
+                "translationEn": "aloud"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "then",
+                "translationFa": "then",
+                "translationEn": "then"
+              },
+              {
+                "surface": "used",
+                "translationFa": "used",
+                "translationEn": "used"
+              },
+              {
+                "surface": "it",
+                "translationFa": "it",
+                "translationEn": "it"
+              },
+              {
+                "surface": "in",
+                "translationFa": "in",
+                "translationEn": "in"
+              },
+              {
+                "surface": "her",
+                "translationFa": "her",
+                "translationEn": "her"
+              },
+              {
+                "surface": "vocabulary",
+                "translationFa": "vocabulary",
+                "translationEn": "vocabulary"
+              },
+              {
+                "surface": "review",
+                "translationFa": "review",
+                "translationEn": "review"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-6",
+            "text": "Before the bell rang, the class checked the spelling and read every example once more.",
+            "translationFa": "پیش از به صدا درآمدن زنگ، کلاس املای واژه‌ها را بررسی کرد و همهٔ مثال‌ها را یک بار دیگر خواند.",
+            "translationEn": "Before the bell rang, the class checked the spelling and read every example once more.",
+            "tokens": [
+              {
+                "surface": "Before",
+                "translationFa": "Before",
+                "translationEn": "Before"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "bell",
+                "translationFa": "bell",
+                "translationEn": "bell"
+              },
+              {
+                "surface": "rang",
+                "translationFa": "rang",
+                "translationEn": "rang"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "class",
+                "translationFa": "class",
+                "translationEn": "class"
+              },
+              {
+                "surface": "checked",
+                "translationFa": "checked",
+                "translationEn": "checked"
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "spelling",
+                "translationFa": "spelling",
+                "translationEn": "spelling"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "read",
+                "translationFa": "read",
+                "translationEn": "read"
+              },
+              {
+                "surface": "every",
+                "translationFa": "every",
+                "translationEn": "every"
+              },
+              {
+                "surface": "example",
+                "translationFa": "example",
+                "translationEn": "example"
+              },
+              {
+                "surface": "once",
+                "translationFa": "once",
+                "translationEn": "once"
+              },
+              {
+                "surface": "more",
+                "translationFa": "more",
+                "translationEn": "more"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-7",
+            "text": "They noticed that context helped them remember more than a translation alone.",
+            "translationFa": "آن‌ها فهمیدند که بافت جمله بیش از ترجمهٔ تنها به یادسپاری کمک می‌کند.",
+            "translationEn": "They noticed that context helped them remember more than a translation alone.",
+            "tokens": [
+              {
+                "surface": "They",
+                "translationFa": "They",
+                "translationEn": "They"
+              },
+              {
+                "surface": "noticed",
+                "translationFa": "noticed",
+                "translationEn": "noticed"
+              },
+              {
+                "surface": "that",
+                "translationFa": "that",
+                "translationEn": "that"
+              },
+              {
+                "surface": "context",
+                "translationFa": "context",
+                "translationEn": "context"
+              },
+              {
+                "surface": "helped",
+                "translationFa": "helped",
+                "translationEn": "helped"
+              },
+              {
+                "surface": "them",
+                "translationFa": "them",
+                "translationEn": "them"
+              },
+              {
+                "surface": "remember",
+                "translationFa": "remember",
+                "translationEn": "remember"
+              },
+              {
+                "surface": "more",
+                "translationFa": "more",
+                "translationEn": "more"
+              },
+              {
+                "surface": "than",
+                "translationFa": "than",
+                "translationEn": "than"
+              },
+              {
+                "surface": "a",
+                "translationFa": "a",
+                "translationEn": "a"
+              },
+              {
+                "surface": "translation",
+                "translationFa": "translation",
+                "translationEn": "translation"
+              },
+              {
+                "surface": "alone",
+                "translationFa": "alone",
+                "translationEn": "alone"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-8",
+            "text": "Sara asked each friend to write an original sentence for one difficult word.",
+            "translationFa": "سارا از هر دوستش خواست برای یکی از واژه‌های دشوار جمله‌ای تازه بنویسد.",
+            "translationEn": "Sara asked each friend to write an original sentence for one difficult word.",
+            "tokens": [
+              {
+                "surface": "Sara",
+                "translationFa": "Sara",
+                "translationEn": "Sara"
+              },
+              {
+                "surface": "asked",
+                "translationFa": "asked",
+                "translationEn": "asked"
+              },
+              {
+                "surface": "each",
+                "translationFa": "each",
+                "translationEn": "each"
+              },
+              {
+                "surface": "friend",
+                "translationFa": "friend",
+                "translationEn": "friend"
+              },
+              {
+                "surface": "to",
+                "translationFa": "to",
+                "translationEn": "to"
+              },
+              {
+                "surface": "write",
+                "translationFa": "write",
+                "translationEn": "write"
+              },
+              {
+                "surface": "an",
+                "translationFa": "an",
+                "translationEn": "an"
+              },
+              {
+                "surface": "original",
+                "translationFa": "original",
+                "translationEn": "original"
+              },
+              {
+                "surface": "sentence",
+                "translationFa": "sentence",
+                "translationEn": "sentence"
+              },
+              {
+                "surface": "for",
+                "translationFa": "for",
+                "translationEn": "for"
+              },
+              {
+                "surface": "one",
+                "translationFa": "one",
+                "translationEn": "one"
+              },
+              {
+                "surface": "difficult",
+                "translationFa": "difficult",
+                "translationEn": "difficult"
+              },
+              {
+                "surface": "word",
+                "translationFa": "word",
+                "translationEn": "word"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          },
+          {
+            "id": "story-3-9",
+            "text": "The next day, the learners tested one another and corrected their cards together.",
+            "translationFa": "روز بعد، زبان‌آموزان از یکدیگر آزمون گرفتند و کارت‌هایشان را با هم اصلاح کردند.",
+            "translationEn": "The next day, the learners tested one another and corrected their cards together.",
+            "tokens": [
+              {
+                "surface": "The",
+                "translationFa": "The",
+                "translationEn": "The"
+              },
+              {
+                "surface": "next",
+                "translationFa": "next",
+                "translationEn": "next"
+              },
+              {
+                "surface": "day",
+                "translationFa": "day",
+                "translationEn": "day"
+              },
+              {
+                "surface": ",",
+                "translationFa": ",",
+                "translationEn": ","
+              },
+              {
+                "surface": "the",
+                "translationFa": "the",
+                "translationEn": "the"
+              },
+              {
+                "surface": "learners",
+                "translationFa": "learners",
+                "translationEn": "learners"
+              },
+              {
+                "surface": "tested",
+                "translationFa": "tested",
+                "translationEn": "tested"
+              },
+              {
+                "surface": "one",
+                "translationFa": "one",
+                "translationEn": "one"
+              },
+              {
+                "surface": "another",
+                "translationFa": "another",
+                "translationEn": "another"
+              },
+              {
+                "surface": "and",
+                "translationFa": "and",
+                "translationEn": "and"
+              },
+              {
+                "surface": "corrected",
+                "translationFa": "corrected",
+                "translationEn": "corrected"
+              },
+              {
+                "surface": "their",
+                "translationFa": "their",
+                "translationEn": "their"
+              },
+              {
+                "surface": "cards",
+                "translationFa": "cards",
+                "translationEn": "cards"
+              },
+              {
+                "surface": "together",
+                "translationFa": "together",
+                "translationEn": "together"
+              },
+              {
+                "surface": ".",
+                "translationFa": ".",
+                "translationEn": "."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
